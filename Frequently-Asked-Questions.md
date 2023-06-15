@@ -1,0 +1,1 @@
+This page will be updated periodically to address questions that users of the shipping module have posted.
