@@ -1,6 +1,4 @@
-# Configuring the Shipping Module
-
-## Admin Configuration
+# Admin Configuration
 
 The `upsoauth` shipping module provides the following configuration settings:
 
