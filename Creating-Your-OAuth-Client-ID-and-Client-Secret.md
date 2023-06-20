@@ -16,6 +16,6 @@ From the next page, give your App a name and choose the Products associated with
 You'll see a confirmation page next that contains your _Client ID_ and _Client Secret_ (just click on the eyeball icon to view).  These two values are required to enable the `upsoauth` shipping module.
 ![image](https://github.com/lat9/upsoauth/assets/2685585/80296ac4-97aa-4d12-88bd-4913aa5ebf6c)
 
-Note, too, that you can always return to your [My Apps](https://developer.ups.com/apps?loc=en_US) page to view this information at a later time.
+Note, too, that you can always login to your Developer account and return to your [My Apps](https://developer.ups.com/apps?loc=en_US) page to view this information at a later time.
 
 
