@@ -25,6 +25,7 @@ The `upsoauth` shipping module provides the following configuration settings:
 | Unit Weight                                 | Identify the weight unit, either `LBS` (default) or `KGS` in which the weights of your packages are sent to UPS.  Make sure that the weight unit is correct for your *Origin Country* or no UPS quotes will be available! |
 | Quote Type                                  | Indicate whether packages are sent to `Commercial` (default) or `Residential` addresses. |
 | Handling Fee                                | Identify any handling fee, either a fixed amount or a percentage of the UPS-quoted amount, to be added to the pricing displayed for the quotes returned by UPS.  The default value is `0`. |
+| Fixed Handling Fee, Order or Box?           | If the handling fee is a _fixed amount_, should it be applied once per order (the default) or for every box?  Added v1.2.0.  |
 | UPS Currency Code                           | Identify the 3-character currency code (default `USD`) used to identify monetary amounts (like package value) sent to UPS for the quote response.  Make sure that the currency-code is correct for your *Origin Country* or no UPS quotes will be available! |
 | Enable Insurance                            | Indicate whether (`True`, the default) or not (`False`) UPS insurance is to be added to any quotes returned from UPS. |
 | Shipping Methods                            | Choose the various UPS shipping methods that you want to offer to customers on your storefront. |
