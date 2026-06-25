@@ -6,6 +6,6 @@ Starting with v1.4.0 of the shipping module, each package's dimensions is calcul
 
 1. Dimensional shipping must be enabled via configuration.
 2. The site's `products` table must include three fields: `products_width`, `products_length` and `products_height`.
-3. **All** products in the order must have non-zero values in each of the above fields.
+3. At least one product in the order must have non-zero values in each of the above fields.
 
-If all of the above conditions is met, _each_ package's dimensions are sent as the maximum width, length and height for all of the order's products.
+If all of the above conditions is met, _each_ package's dimensions are sent as the maximum width, length and height those non-zero values.
