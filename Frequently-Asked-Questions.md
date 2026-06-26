@@ -1,6 +1,6 @@
 This page will be updated periodically to address questions that users of the shipping module have posted.
 
-## How are box dimensions calculated?
+## How are package dimensions calculated?
 
 Starting with v1.4.0 of the shipping module, each package's dimensions is calculated as the maximum width, length and height of all products in the order. For these dimensions to be included in a UPS rating request,
 
