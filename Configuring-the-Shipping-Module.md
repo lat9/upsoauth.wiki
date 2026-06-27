@@ -44,6 +44,7 @@ The `upsoauth` shipping module provides the following configuration settings:
 | UPS Currency Code                           | Identify the 3-character currency code (default `USD`) used to identify monetary amounts (like package value) sent to UPS for the quote response.  Make sure that the currency-code is correct for your *Origin Country* or no UPS quotes will be available! |
 | Enable Insurance                            | Indicate whether (`True`, the default) or not (`False`) UPS insurance is to be added to any quotes returned from UPS. |
 | Shipping Methods                            | Choose the various UPS shipping methods that you want to offer to customers on your storefront. |
+| Display the USPS P.O. Box Caution? | Should a message display on the storefront to note that UPS does not ship to USPS P.O. Boxes? Added in v1.4.0. |
 | Check for Updates?                          | Choose how you want the shipping-module to check for any updates on Zen Cart, either `Always` (default), `Never` or `On Demand`, when viewing the admin's *Modules :: Shipping* page.  The `On Demand` setting will check once, when you save the setting, and then revert the setting to `Never`. |
 | Enable debug                                | Indicate whether (`true`) or not (`false`, the default) the shipping module should create a debug output showing the rate request sent to UPS and the associated UPS response.  The output (`/logs/upsauth-Ymd.log`) can be useful in determining why UPS rates are not being displayed. |
 
